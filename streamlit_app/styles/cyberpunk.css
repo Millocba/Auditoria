@@ -1,0 +1,136 @@
+/* ================================
+   CYBERPUNK / TECH STREAMLIT THEME
+   ================================ */
+
+/* Background general */
+[data-testid="stAppViewContainer"] {
+    background: radial-gradient(circle at top left, #0a0014, #03010f 60%, #000000);
+    color: #e0e0ff;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0a0014, #050017, #000000);
+    border-right: 2px solid #8a00ff;
+    box-shadow: 0 0 20px #8a00ff;
+}
+
+[data-testid="stSidebar"] * {
+    color: #d2bfff !important;
+}
+
+/* Títulos */
+h1, h2, h3, h4 {
+    color: #a855ff !important;
+    text-shadow: 0 0 15px #a855ff;
+    font-weight: 700 !important;
+}
+
+/* Texto */
+body, p, div {
+    color: #e3d7ff !important;
+}
+
+/* Botones */
+button[kind="primary"] {
+    background: linear-gradient(90deg, #6a00ff, #00d4ff) !important;
+    color: #ffffff !important;
+    text-shadow: 0 0 6px rgba(255,255,255,0.85);
+    border-radius: 8px;
+    border: 1px solid #b37bff;
+    box-shadow: 0 0 15px #8a00ff;
+    font-weight: 700;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #00d4ff, #6a00ff) !important;
+    box-shadow: 0 0 25px #d000ff;
+}
+
+/* KPI metrics */
+[data-testid="stMetricValue"] {
+    color: #00d4ff !important;
+    text-shadow: 0 0 15px #00d4ff;
+    font-size: 2rem !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #b37bff !important;
+}
+
+/* Cards / Contenedores */
+.block-container {
+    padding-top: 2.3rem !important;
+    padding-bottom: 1rem !important;
+}
+
+div[data-testid="stHorizontalBlock"] {
+    border: 1px solid #7a00ff;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: rgba(20, 0, 40, 0.35);
+    box-shadow: 0 0 20px #7a00ff;
+}
+
+/* Tablas */
+.dataframe {
+    color: #dcd6ff !important;
+}
+
+tbody tr:hover {
+    background-color: rgba(120, 0, 255, 0.3) !important;
+}
+
+th, td {
+    color: #dcd6ff !important;
+    border-color: #8a00ff !important;
+}
+
+/* Tabs */
+[data-baseweb="tab"] {
+    background-color: rgba(20, 0, 40, 0.4);
+    border-radius: 6px;
+    color: #dcd6ff;
+}
+
+[data-baseweb="tab"]:hover {
+    background-color: rgba(120, 0, 255, 0.4);
+}
+
+[data-baseweb="tab"][aria-selected="true"] {
+    background-color: #7a00ff !important;
+    color: white !important;
+    text-shadow: 0 0 10px white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0014;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7a00ff;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b300ff;
+}
+
+/* Inputs y Selects */
+input, select, textarea {
+    background-color: rgba(20, 0, 40, 0.7) !important;
+    color: #dcd6ff !important;
+    border-radius: 6px !important;
+    border: 1px solid #7a00ff !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #00d4ff !important;
+    box-shadow: 0 0 15px #00d4ff;
+}

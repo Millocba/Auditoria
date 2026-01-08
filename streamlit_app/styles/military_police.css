@@ -1,0 +1,26 @@
+body, .stApp {
+    background-color: #0b1118;
+    color: #e6e6e6;
+}
+
+h1, h2, h3 {
+    color: #4da6ff !important;
+    font-weight: 700;
+}
+
+.stMetric {
+    background-color: #0f1a25;
+    border-left: 5px solid #ffd000;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.stButton>button {
+    background-color: #003366 !important;
+    border: 1px solid #ffd000 !important;
+    color: white !important;
+}
+
+.stDataFrame {
+    border: 1px solid #003366 !important;
+}

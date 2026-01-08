@@ -1,0 +1,20 @@
+body, .stApp {
+    background: #f5f7fa !important;
+    color: #222 !important;
+}
+
+h1, h2, h3 {
+    color: #003366 !important;
+}
+
+.stMetric {
+    background: white;
+    border: 1px solid #dde3ee;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.stButton>button {
+    background: #005bb5 !important;
+    color: white !important;
+}

@@ -1,0 +1,79 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.log
+
+# =========================
+# Virtualenv
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# OS / Editors
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+.streamlit/*.toml
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data / Outputs
+# =========================
+data/output/
+data/tmp/
+data/cache/
+*.parquet
+*.feather
+
+# (si querés ignorar inputs reales)
+data/input/
+
+# =========================
+# Geo / GIS
+# =========================
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qmd
+*.qgz
+*.tif
+*.tiff
+*.geojson.tmp
+
+# =========================
+# Env vars
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Build / Dist
+# =========================
+dist/
+build/
+*.egg-info/
